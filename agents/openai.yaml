@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 本地项目恢复"
+  short_description: "切换账号后恢复消失的本地项目及可见旧聊天归属，含备份与客户端核验"
+  default_prompt: "请使用 $codex-local-project-recovery，排查并恢复切换账号后消失的本地项目，将当前账号可见的旧聊天按原项目归属恢复，并核验结果。"
